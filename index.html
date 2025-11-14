@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Controle de Portaria de Obras</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-charcoal': '#1E2124', // Main background
+              'brand-lead': '#282B30',    // Card backgrounds, secondary elements
+              'brand-steel': '#36393F',   // Borders, inputs, lighter elements
+              'brand-slate': '#40444B',   // Darker gray for accents
+              'brand-amber': '#F39C12',   // Primary accent color (replaces yellow)
+              'brand-blue': '#3498DB',    // Secondary accent
+              'brand-text': '#DCDDDE',    // Main text color
+              'brand-text-muted': '#A0A2A5', // Muted text
+              'feedback-success': '#2ECC71',
+              'feedback-error': '#E74C3C',
+            },
+            boxShadow: {
+              'top': '0 -4px 6px -1px rgba(0, 0, 0, 0.2), 0 -2px 4px -1px rgba(0, 0, 0, 0.1)',
+            }
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-charcoal text-brand-text">
+    <div id="root" class="flex flex-col h-screen"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
